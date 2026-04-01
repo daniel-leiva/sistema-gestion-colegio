@@ -90,8 +90,8 @@ WSGI_APPLICATION = 'proyecto1.wsgi.application'
 
 
 DATABASES = {
-    'default':{
-        'ENGINE':'django.db.backends.postgresql_psycopg2',
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql_psycopg2',
         'NAME': 'Colegio',
         'USER': 'postgres',
         'PASSWORD': os.getenv('DB_PASSWORD'),
