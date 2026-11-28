@@ -4,7 +4,9 @@ Aplicación web académica desarrollada con Django y PostgreSQL para la administ
 
 ## Vista previa
 
-![Formulario de estudiante y gestión de profesores](docs/screenshots/Diapositiva3.JPG)
+| Panel administrativo y listado de estudiantes | Formulario de estudiante y gestión de profesores |
+| :---: | :---: |
+| ![Panel administrativo y listado de estudiantes](docs/screenshots/Diapositiva2.JPG) | ![Formulario de estudiante y gestión de profesores](docs/screenshots/Diapositiva3.JPG) |
 
 ## Características principales
 
